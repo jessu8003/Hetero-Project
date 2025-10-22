@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./about.css">
+</head>
+<body>
+    <!-- About Page Header & Breadcrumbs -->
+     <div>
+        <div class="about-header">
+            <nav class="about-navbar">
+              <img src="./Images/./Hetero logo 1.png" alt="Hetero Logo" class="about-logo">
+              <div class="about-nav-links">
+                <a href="about.html" class="active-nav">About Us</a>
+                <a href="#">Focus Areas</a>
+                <a href="#">Expertise</a>
+                <a href="#">Responsibility</a>
+                <a href="#">News And Media</a>
+              </div>
+              <div class="about-left-links">
+                <a href="#">Contact us</a>
+                <a href="#">Careers</a>
+              </div>
+              <!-- If you have country selector or Amarox logo, keep it here on the right -->
+              
+            </nav>
+            <!-- Breadcrumbs etc... -->
+          
+          
+    <div class="about-breadcrumbs">
+      <span>Home</span> &gt;
+      <span>About Us</span> &gt;
+      <span class="current">Who we are</span>
+    </div>
+  </div>
+  <!-- Promise Section -->
+<section class="promise-section">
+    <div class="promise-header">
+      <h1>The promise of a healthier world</h1>
+    </div>
+  
+    <div class="promise-summary">
+      We are one of world’s leading producers of key Active Pharmaceutical Ingredients (APIs) and generic formulations
+      with presence in 140+ countries and backed by 30 years of experience in the pharma sector. We endeavour to serve patients by moulding science and technology into therapies to improve health outcomes and people’s lives.
+    </div>
+  
+    <div class="promise-cards-row">
+      <div class="promise-card">
+        Among the largest producers of APIs in the world
+      </div>
+      <div class="promise-card">
+        Catering to 40% of existing global demand for Anti-Retroviral (ARV) APIs and Finished Dosage Forms (FDFs) used in HIV/AIDS treatment *
+      </div>
+      <div class="promise-card">
+        A trusted partner of choice to multinational pharma giants and global procurement bodies
+      </div>
+    </div>
+  
+    <div class="promise-ref">
+      *Ref: 1. UNAIDS Data 2017  |  2. Global AIDS Update 2017  |  3. UNAIDS.org  |  4. Either API or FDF. Data on file
+    </div>
+  
+    <div class="promise-note">
+      We value transparency and integrity. We attract some of the best talent in the industry and enjoy the trust of our stakeholders.
+    </div>
+  </section>
+  <section class="about-purpose">
+    <div class="about-purpose-left">
+      <div class="purpose-lead">Purpose that drives us</div>
+      <div class="purpose-title">Inspiring human belief<br>in a healthier world.</div>
+      <div class="purpose-desc">
+        At Hetero, our every action seeks to inspire human belief in accessibility and affordability of life-saving medicines across the world.
+      </div>
+    </div>
+    <div class="about-purpose-right">
+      <img src="./Images/./purpose-drives-pic1.jpg" alt="Lab Team" />
+    </div>
+  </section>
+  <section class="values-section">
+    <div class="values-image">
+      <img src="./Images/./value-pic1.jpg" alt="Production Team" />
+    </div>
+    <div class="values-content">
+      <h2 class="values-title">Values that set us apart</h2>
+      <div class="values-desc">
+        Our core values are the cornerstone of our internal conduct and guide our relationships with customers, partners and stakeholders.
+      </div>
+      <div class="values-list">
+        <div class="values-item">
+          <span class="value-header">Knowledge</span>
+          <button class="value-toggle" onclick="toggleValue(this)">+</button>
+          <div class="value-content">We use knowledge to deliver innovative, effective solutions in all we do.</div>
+        </div>
+        <div class="values-item">
+          <span class="value-header">Integrity</span>
+          <button class="value-toggle" onclick="toggleValue(this)">+</button>
+          <div class="value-content">Integrity is central to our relationships and our work culture.</div>
+        </div>
+        <div class="values-item">
+          <span class="value-header">Trust</span>
+          <button class="value-toggle" onclick="toggleValue(this)">+</button>
+          <div class="value-content">Trust forms the foundation of our collaboration with partners and patients.</div>
+        </div>
+        <div class="values-item">
+          <span class="value-header">Agility</span>
+          <button class="value-toggle" onclick="toggleValue(this)">+</button>
+          <div class="value-content">Agility helps us adapt and thrive in a changing world.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  
+  
+
+</div>
+<script>
+    window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar');
+      if(window.scrollY > 30) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+    </script>
+    
+  
+    
+</body>
+</html>
